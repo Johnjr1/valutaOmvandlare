@@ -1,0 +1,14 @@
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/bin/Debug/net9.0/valutaOmvandlare
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/bin/Debug/net9.0/valutaOmvandlare.deps.json
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/bin/Debug/net9.0/valutaOmvandlare.runtimeconfig.json
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/bin/Debug/net9.0/valutaOmvandlare.dll
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/bin/Debug/net9.0/valutaOmvandlare.pdb
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/obj/Debug/net9.0/valutaOmvandlare.GeneratedMSBuildEditorConfig.editorconfig
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/obj/Debug/net9.0/valutaOmvandlare.AssemblyInfoInputs.cache
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/obj/Debug/net9.0/valutaOmvandlare.AssemblyInfo.cs
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/obj/Debug/net9.0/valutaOmvandlare.csproj.CoreCompileInputs.cache
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/obj/Debug/net9.0/valutaOmvandlare.dll
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/obj/Debug/net9.0/refint/valutaOmvandlare.dll
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/obj/Debug/net9.0/valutaOmvandlare.pdb
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/obj/Debug/net9.0/valutaOmvandlare.genruntimeconfig.cache
+/Users/johnjr/Documents/Backend Cloud/Objektsorienterad Programmering med C# del1/Ons 8e okt/valutaOmvandlare/obj/Debug/net9.0/ref/valutaOmvandlare.dll
